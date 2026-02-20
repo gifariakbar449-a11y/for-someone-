@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maaf Talita Amirahh</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0b0b12;
+  color:#f2f2f2;
+  overflow:hidden;
+}
+
+audio{display:none;}
+
+.slider{
+  display:flex;
+  width:1000%;
+  height:100vh;
+  transition:transform .45s ease;
+}
+
+.slide{
+  width:100vw;
+  padding:28px;
+  box-sizing:border-box;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.box{
+  max-width:650px;
+  background:#141422;
+  padding:26px;
+  border-radius:16px;
+}
+
+h1{
+  text-align:center;
+  font-size:1.6rem;
+  margin-bottom:18px;
+}
+
+p{
+  font-size:1rem;
+  line-height:1.85;
+}
+
+.nav{
+  position:fixed;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:16px;
+}
+
+button{
+  background:#ff7aa2;
+  border:none;
+  color:#000;
+  padding:10px 20px;
+  border-radius:22px;
+  font-size:.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgm" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/10/25/audio_946b7e0c1f.mp3">
+</audio>
+
+<div class="slider" id="slider">
+
+<!-- SLIDE 1 -->
+<div class="slide"><div class="box">
+<h1>Talita Amirahh</h1>
+<p>
+Halaman ini aku buat khusus buat kamu, Talita.
+Aku nulis semua ini dengan hati yang penuh penyesalan,
+bukan buat cari pembelaan,
+tapi buat jujur kalau aku sadar aku salah
+dan aku sadar aku udah nyakitin kamu.
+</p>
+</div></div>
+
+<!-- SLIDE 2 -->
+<div class="slide"><div class="box">
+<p>
+Nulis ini gak gampang buat aku.
+Setiap kalimatnya selalu ngingetin aku
+ke momen di mana aku seharusnya lebih jaga perasaan kamu,
+tapi aku malah lalai dan ngeremehin.
+</p>
+</div></div>
+
+<!-- SLIDE 3 -->
+<div class="slide"><div class="box">
+<p>
+Kamu percaya sama aku, Talita.
+Kamu nganggep aku aman.
+Dan aku malah ngecewain kepercayaan itu
+tanpa benar-benar mikirin
+seberapa besar dampaknya ke perasaan kamu.
+</p>
+</div></div>
+
+<!-- SLIDE 4 -->
+<div class="slide"><div class="box">
+<p>
+Sampai sekarang aku masih sering kepikiran
+gimana perasaan kamu waktu itu.
+Kecewa, sedih, dan ngerasa gak dihargai.
+Dan semua rasa itu datang dari sikapku sendiri.
+</p>
+</div></div>
+
+<!-- SLIDE 5 -->
+<div class="slide"><div class="box">
+<p>
+Aku gak mau cari alasan apa pun.
+Aku gak mau nyalahin keadaan atau siapa pun.
+Aku salah, Talita.
+Dan aku mau bertanggung jawab atas luka yang aku buat.
+</p>
+</div></div>
+
+<!-- SLIDE 6 -->
+<div class="slide"><div class="box">
+<p>
+Aku lupa satu hal yang paling penting:
+perasaan kamu itu nyata dan berharga.
+Kamu pantas diperlakukan dengan lebih baik,
+dan aku gagal di bagian itu.
+</p>
+</div></div>
+
+<!-- SLIDE 7 -->
+<div class="slide"><div class="box">
+<p>
+Kalau sekarang kamu butuh waktu,
+aku ngerti.
+Kalau kamu butuh jarak,
+aku terima.
+Karena aku tau luka gak bisa sembuh dipaksa.
+</p>
+</div></div>
+
+<!-- SLIDE 8 -->
+<div class="slide"><div class="box">
+<p>
+Penyesalan ini bukan cuma kata.
+Aku benar-benar kepikiran,
+benar-benar ngerasa bersalah,
+dan benar-benar sadar
+kalau aku harus berubah.
+</p>
+</div></div>
+
+<!-- SLIDE 9 (BARU) -->
+<div class="slide"><div class="box">
+<p>
+Sekarang yang bisa aku lakuin
+bukan cuma minta maaf,
+tapi mulai berusaha dengan sungguh-sungguh.
+Bukan janji besar,
+tapi langkah kecil yang nyata.
+Belajar lebih peka,
+lebih jaga sikap,
+dan lebih mikirin perasaan kamu di setiap tindakan aku.
+</p>
+</div></div>
+
+<!-- SLIDE 10 (BARU) -->
+<div class="slide"><div class="box">
+<p>
+Talita Amirahh,
+aku mungkin belum bisa jadi orang yang sempurna,
+tapi satu hal yang jujur:
+aku sungguh-sungguh mau berusaha.
+Kalau suatu hari kamu mau lihat itu,
+aku akan buktikan lewat perubahan,
+bukan lewat kata-kata lagi.
+</p>
+</div></div>
+
+</div>
+
+<div class="nav">
+  <button onclick="prev()">◀</button>
+  <button onclick="next()">▶</button>
+</div>
+
+<script>
+let index = 0;
+const slider = document.getElementById('slider');
+const audio = document.getElementById('bgm');
+
+document.body.addEventListener('click', ()=>{
+  audio.volume = 0.5;
+  audio.play();
+},{once:true});
+
+function update(){
+  slider.style.transform = `translateX(-${index*100}vw)`;
+}
+function next(){ if(index<9){index++; update();}}
+function prev(){ if(index>0){index--; update();}}
+</script>
+
+</body>
+</html>
